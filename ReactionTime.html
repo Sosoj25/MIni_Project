@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="th">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>⚡ Reaction Time — MindLab Arcade</title>
+    <link rel="stylesheet" href="ReactionTime.css">
+</head>
+
+<body>
+    <div class="container reaction-container">
+        <header class="header">
+            <h1 class="title">⚡ Reaction Time</h1>
+            <p class="subtitle">กดให้เร็วเมื่อวงกลมเปลี่ยนสี — วัดความไวของคุณ!</p>
+        </header>
+
+        <section class="status-box">
+            <div>สถานะ: <strong id="status">พร้อม</strong></div>
+            <div class="status-row">
+                <div>ครั้งล่าสุด: <span id="lastTime">-</span> ms</div>
+                <div>ดีที่สุด: <span id="bestTime">-</span> ms</div>
+            </div>
+        </section>
+
+        <main class="reaction-area">
+            <div id="target" class="target ready">
+                <span id="prompt">เริ่มเพื่อเล่น</span>
+            </div>
+        </main>
+
+        <section class="buttons">
+            <button id="startBtn" class="btn primary">เริ่ม</button>
+            <button id="againBtn" class="btn warning">เล่นอีกครั้ง</button>
+            <button id="resetBtn" class="btn ghost">รีเซ็ตสถิติ</button>
+            <button id="homeBtn" class="btn home">กลับหน้า Home</button>
+        </section>
+
+        <footer style="margin-top:18px; font-size:13px; opacity:.8;">
+            ทิป: ถ้ากดก่อนวงกลมเปลี่ยนสี จะถือว่า "False Start" ⚠️
+        </footer>
+    </div>
+
+    <script src="ReactionTime.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="th">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>⏱ เกมนับเวลา — MindLab Arcade</title>
+    <link rel="stylesheet" href="Time.css" />
+</head>
+
+<body>
+    <div class="container time-container">
+        <header class="header">
+            <h1 class="title">⏱ เกมนับเวลา</h1>
+            <p class="subtitle">ตั้งเป้า → กดเริ่ม → กดหยุดเมื่อคิดว่าเวลาผ่านตามเป้า</p>
+        </header>
+
+        <section class="status-box">
+            <div>สถานะ: <strong id="status">พร้อมเล่น</strong></div>
+            <div class="status-row">
+                <div>เป้า (วินาที): <input id="targetInput" type="number" min="1" value="5" /></div>
+                <div>ผลล่าสุด: <span id="lastDiff">-</span> s</div>
+            </div>
+            <div class="status-row">
+                <div>ยอดเยี่ยม (น้อยสุด): <span id="bestScore">-</span> s</div>
+                <div>เวลาแสดง: <span id="showTime">0.000</span> s</div>
+            </div>
+        </section>
+
+        <main class="timer-area">
+            <div id="display" class="display">0.000 s</div>
+            <div class="hint">พยายามกดหยุดให้ใกล้ค่าเป้าหมายที่สุด 👇</div>
+        </main>
+
+        <section class="buttons">
+            <button id="startBtn" class="btn primary">เริ่ม</button>
+            <button id="stopBtn" class="btn warning" disabled>หยุด</button>
+            <button id="resetBtn" class="btn ghost">รีเซ็ตสถิติ</button>
+            <button id="homeBtn" class="btn home">กลับหน้า Home</button>
+        </section>
+
+        <footer style="margin-top:14px; font-size:13px; opacity:.8;">
+            วิธีเล่น: ตั้งเป้า (วินาที) กดเริ่มแล้วรอ → เมื่อคิดว่าเวลาผ่านตามเป้าให้กดหยุด — ผลคือความต่าง (|เวลา - เป้า|)
+        </footer>
+    </div>
+
+    <script src="Time.js"></script>
+</body>
+
+</html>

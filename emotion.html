@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>😊 ทายอารมณ์จากภาพ — MindLab Arcade</title>
+    <link rel="stylesheet" href="emotion.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header class="header">
+            <h1 class="title">😊 ทายอารมณ์จากภาพ</h1>
+            <p class="subtitle">ดูภาพและเลือกอารมณ์ที่ถูกต้อง</p>
+        </header>
+
+        <section class="status-box">
+            <div>สถานะ: <strong id="status">เริ่มเกมเพื่อเล่น</strong></div>
+            <div class="status-row">
+                <div>คะแนน: <span id="score">0</span></div>
+                <div>สูงสุด: <span id="best">0</span></div>
+            </div>
+        </section>
+
+        <main class="emotion-area">
+            <img id="emotionImg" class="emotion-img" src="michael-scott.gif" alt="emotion">
+        </main>
+
+        <section class="choices" id="choices"></section>
+
+        <section class="buttons">
+            <button id="startBtn" class="btn primary">เริ่มเกม</button>
+            <button id="resetBtn" class="btn ghost">รีเซ็ตคะแนน</button>
+            <button id="homeBtn" class="btn home">กลับหน้า Home</button>
+        </section>
+
+    </div>
+
+    <script src="emotion.js"></script>
+</body>
+
+</html>

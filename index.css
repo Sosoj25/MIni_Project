@@ -1,0 +1,69 @@
+body {
+    text-align: center;
+    font-family: "Inter", "Noto Sans Thai", sans-serif;
+    background: radial-gradient(circle at top, #1a2640, #0f1724 70%);
+    color: #e6eef8;
+    padding-top: 40px;
+    margin: 0;
+}
+
+.title {
+    font-size: 36px;
+    font-weight: 800;
+    color: #ffffff;
+    text-shadow: 0 0 20px #60a5fa;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    font-size: 16px;
+    opacity: 0.7;
+    margin-bottom: 30px;
+}
+
+.menu {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 320px;
+    margin: auto;
+}
+
+.card {
+    background: rgba(255, 255, 255, 0.05);
+    border: 2px solid rgba(96, 165, 250, 0.4);
+    padding: 18px;
+    border-radius: 16px;
+    backdrop-filter: blur(6px);
+    box-shadow: 0 0 20px rgba(96, 165, 250, 0.25);
+    transition: 0.25s ease;
+}
+
+.card:hover {
+    transform: scale(1.07);
+    box-shadow: 0 0 30px rgba(96, 165, 250, 0.55);
+    border-color: rgba(148, 187, 255, 0.9);
+}
+
+.card a {
+    text-decoration: none;
+    font-size: 22px;
+    font-weight: 600;
+    color: #9cc9ff;
+}
+
+.card a:hover {
+    color: white;
+}
+
+
+/* RESPONSIVE */
+
+@media(max-width:480px) {
+    .menu {
+        width: 90%;
+    }
+    .title {
+        font-size: 30px;
+    }
+}

@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="th">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>เกมทดสอบความจำ — Memory Test</title>
+    <link rel="stylesheet" href="memory.css" />
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header class="header">
+            <h1>เกมทดสอบความจำ 🧠</h1>
+            <p class="subtitle">จำลำดับสีให้ได้ แล้วกดตามให้ถูกต้อง</p>
+        </header>
+
+        <section class="status-box">
+            <div>สถานะ: <span id="status">พร้อมเล่น</span></div>
+            <div class="status-row">
+                <div>ระดับ: <span id="level">0</span></div>
+                <div>คะแนนสูงสุด: <span id="highscore">0</span></div>
+            </div>
+            <div>รอบ: <span id="round">0</span></div>
+        </section>
+
+        <!-- กระดาน -->
+        <section class="board" id="board">
+            <div class="tile c1" data-id="0">1</div>
+            <div class="tile c2" data-id="1">2</div>
+            <div class="tile c3" data-id="2">3</div>
+            <div class="tile c4" data-id="3">4</div>
+        </section>
+
+        <!-- ปุ่ม -->
+        <section class="buttons">
+            <button id="startBtn" class="btn primary">เริ่มเกม</button>
+            <button id="restartBtn" class="btn warning">เริ่มใหม่ 🔄</button>
+            <button id="strictBtn" class="btn ghost">โหมดยาก: ปิด</button>
+            <button id="resetBtn" class="btn ghost">รีเซ็ตคะแนน</button>
+
+            <!-- ⭐ ปุ่มกลับหน้า Home -->
+            <button id="homeBtn" class="btn home">กลับหน้า Home</button>
+        </section>
+
+    </div>
+
+    <script src="memmory.js"></script>
+</body>
+
+</html>
